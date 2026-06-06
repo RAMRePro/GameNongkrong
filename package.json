@@ -1,0 +1,35 @@
+{
+  "name": "nongkrong",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NONGKRONG - browser hangout party game. A cozy pixel lounge where friends walk around and play a turn-based Indonesian card game. No accounts, just a link.",
+  "scripts": {
+    "dev": "next dev",
+    "party:dev": "partykit dev",
+    "dev:all": "concurrently -n web,party -c blue,magenta \"next dev\" \"partykit dev\"",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "party:deploy": "partykit deploy"
+  },
+  "dependencies": {
+    "nanoid": "^5.1.11",
+    "next": "16.2.7",
+    "partysocket": "^1.1.19",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "concurrently": "^10.0.3",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.7",
+    "partykit": "^0.0.115",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

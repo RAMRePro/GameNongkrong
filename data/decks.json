@@ -1,0 +1,194 @@
+{
+  "decks": [
+    {
+      "id": "ngobrol-dalam",
+      "name": "Ngobrol Dalam",
+      "emoji": "💭",
+      "color": "#5B7CB8",
+      "description": "Pertanyaan reflektif buat ngobrol lebih dalam.",
+      "cards": [
+        { "id": "nd-01", "type": "question", "text": "Apa hal kecil minggu ini yang bikin kamu lumayan bahagia?" },
+        { "id": "nd-02", "type": "question", "text": "Kalau bisa ngobrol sama diri kamu 5 tahun lalu, kamu mau bilang apa?" },
+        { "id": "nd-03", "type": "question", "text": "Hal apa yang dulu kamu takutin tapi ternyata baik-baik aja?" },
+        { "id": "nd-04", "type": "question", "text": "Siapa orang yang paling berpengaruh dalam hidup kamu, dan kenapa?" },
+        { "id": "nd-05", "type": "question", "text": "Apa satu kebiasaan yang pengen banget kamu ubah tahun ini?" },
+        { "id": "nd-06", "type": "question", "text": "Kapan terakhir kali kamu merasa benar-benar bangga sama diri sendiri?" },
+        { "id": "nd-07", "type": "question", "text": "Menurut kamu, sukses versi kamu itu seperti apa sekarang?" },
+        { "id": "nd-08", "type": "question", "text": "Hal apa yang lagi pengen banget kamu pelajari belakangan ini?" },
+        { "id": "nd-09", "type": "question", "text": "Apa nasihat terbaik yang pernah kamu terima dari seseorang?" },
+        { "id": "nd-10", "type": "question", "text": "Kalau punya waktu luang sebulan penuh tanpa kerjaan, kamu mau ngapain?" }
+      ]
+    },
+    {
+      "id": "pilih-mana",
+      "name": "Lebih Pilih Mana",
+      "emoji": "⚖️",
+      "color": "#C77DC0",
+      "description": "Pilih satu, lalu jelasin alasannya. Yang lain boleh ikut milih dulu.",
+      "cards": [
+        { "id": "pm-01", "type": "would_you_rather", "text": "Lebih pilih mana?", "options": ["Bisa terbang", "Bisa tembus pandang"] },
+        { "id": "pm-02", "type": "would_you_rather", "text": "Lebih pilih mana?", "options": ["Liburan ke gunung", "Liburan ke pantai"] },
+        { "id": "pm-03", "type": "would_you_rather", "text": "Lebih pilih mana?", "options": ["Gak bisa main sosmed setahun", "Gak bisa nonton film setahun"] },
+        { "id": "pm-04", "type": "would_you_rather", "text": "Lebih pilih mana?", "options": ["Selalu telat 10 menit", "Selalu kepagian 30 menit"] },
+        { "id": "pm-05", "type": "would_you_rather", "text": "Lebih pilih mana?", "options": ["Kerja yang kamu suka tapi gaji pas-pasan", "Kerja biasa aja tapi gaji gede"] },
+        { "id": "pm-06", "type": "would_you_rather", "text": "Lebih pilih mana?", "options": ["Punya rumah mewah jauh dari mana-mana", "Apartemen kecil di pusat kota"] },
+        { "id": "pm-07", "type": "would_you_rather", "text": "Lebih pilih mana?", "options": ["Bisa baca pikiran orang", "Bisa lihat masa depan kamu sendiri"] },
+        { "id": "pm-08", "type": "would_you_rather", "text": "Lebih pilih mana?", "options": ["Makan favorit tiap hari tapi cuma satu menu", "Menu beda tiap hari tapi gak pernah yang favorit"] },
+        { "id": "pm-09", "type": "would_you_rather", "text": "Lebih pilih mana?", "options": ["Pindah ke kota baru tiap tahun", "Tinggal di satu tempat selamanya"] },
+        { "id": "pm-10", "type": "would_you_rather", "text": "Lebih pilih mana?", "options": ["Selalu jujur banget", "Selalu bisa diam tanpa dicurigai"] }
+      ]
+    },
+    {
+      "id": "pernah-gak",
+      "name": "Pernah Gak Pernah",
+      "emoji": "🙈",
+      "color": "#D9603B",
+      "description": "Dibacain, lalu semua orang reaksi: pernah atau gak pernah.",
+      "cards": [
+        { "id": "pg-01", "type": "never_have_i_ever", "text": "Pernah gak pernah... pura-pura sibuk biar gak diajak ngapa-ngapain." },
+        { "id": "pg-02", "type": "never_have_i_ever", "text": "Pernah gak pernah... ketiduran pas lagi meeting atau kelas online." },
+        { "id": "pg-03", "type": "never_have_i_ever", "text": "Pernah gak pernah... balik ke rumah cuma karena lupa bawa charger." },
+        { "id": "pg-04", "type": "never_have_i_ever", "text": "Pernah gak pernah... nyimpen chat yang gak kebales sampai berhari-hari." },
+        { "id": "pg-05", "type": "never_have_i_ever", "text": "Pernah gak pernah... beli sesuatu cuma karena lagi diskon." },
+        { "id": "pg-06", "type": "never_have_i_ever", "text": "Pernah gak pernah... ngaku udah nonton film padahal belum." },
+        { "id": "pg-07", "type": "never_have_i_ever", "text": "Pernah gak pernah... nge-stalk akun seseorang sampai postingan lama banget." },
+        { "id": "pg-08", "type": "never_have_i_ever", "text": "Pernah gak pernah... tidur lagi padahal alarm udah bunyi 3 kali." },
+        { "id": "pg-09", "type": "never_have_i_ever", "text": "Pernah gak pernah... lupa nama orang pas lagi mau kenalin ke teman." },
+        { "id": "pg-10", "type": "never_have_i_ever", "text": "Pernah gak pernah... bikin to-do list terus gak ngerjain satupun." }
+      ]
+    },
+    {
+      "id": "tebak-tebakan",
+      "name": "Tebak-tebakan",
+      "emoji": "🧠",
+      "color": "#4E8050",
+      "description": "Tebak jawabannya, baru klik lihat jawaban. Mode poin: bener dapat skor.",
+      "cards": [
+        { "id": "tt-01", "type": "trivia", "text": "Apa ibu kota Australia?", "answer": "Canberra (bukan Sydney)." },
+        { "id": "tt-02", "type": "trivia", "text": "Planet apa yang paling besar di tata surya kita?", "answer": "Jupiter." },
+        { "id": "tt-03", "type": "trivia", "text": "Berapa jumlah pemain dalam satu tim sepak bola di lapangan?", "answer": "11 pemain." },
+        { "id": "tt-04", "type": "trivia", "text": "Hewan apa yang dikenal sebagai mamalia tercepat di darat?", "answer": "Cheetah." },
+        { "id": "tt-05", "type": "trivia", "text": "Apa nama selat yang memisahkan Pulau Jawa dan Pulau Sumatra?", "answer": "Selat Sunda." },
+        { "id": "tt-06", "type": "trivia", "text": "Berapa lama waktu Bumi mengelilingi Matahari (dibulatkan)?", "answer": "Sekitar 365 hari (satu tahun)." },
+        { "id": "tt-07", "type": "trivia", "text": "Unsur kimia dengan simbol O adalah?", "answer": "Oksigen." },
+        { "id": "tt-08", "type": "trivia", "text": "Negara mana yang punya penduduk terbanyak di Asia Tenggara?", "answer": "Indonesia." },
+        { "id": "tt-09", "type": "trivia", "text": "Alat musik apa yang punya 88 tuts?", "answer": "Piano." },
+        { "id": "tt-10", "type": "trivia", "text": "Berapa sisi yang dimiliki sebuah segi enam?", "answer": "Enam sisi." }
+      ]
+    },
+    {
+      "id": "hot-take",
+      "name": "Hot Take",
+      "emoji": "🔥",
+      "color": "#E08A2B",
+      "description": "Pernyataan kontroversial. Pemain ambil sikap, yang lain boleh debat.",
+      "cards": [
+        { "id": "ht-01", "type": "hot_take", "text": "Nasi padang paling enak dimakan pakai tangan. Setuju atau nggak?" },
+        { "id": "ht-02", "type": "hot_take", "text": "Film bagus gak perlu ada sekuelnya. Bahas." },
+        { "id": "ht-03", "type": "hot_take", "text": "Bangun pagi itu overrated. Ambil sikap kamu." },
+        { "id": "ht-04", "type": "hot_take", "text": "Mendingan teks daripada nelpon. Setuju?" },
+        { "id": "ht-05", "type": "hot_take", "text": "Kopi sachet kadang lebih enak daripada kopi mahal. Iya atau enggak?" },
+        { "id": "ht-06", "type": "hot_take", "text": "Liburan paling enak itu di rumah aja. Bela argumen kamu." },
+        { "id": "ht-07", "type": "hot_take", "text": "Pizza dengan nanas itu sah-sah aja. Diskusikan." },
+        { "id": "ht-08", "type": "hot_take", "text": "Playlist random lebih bagus daripada milih lagu satu-satu. Setuju?" },
+        { "id": "ht-09", "type": "hot_take", "text": "Buku fisik tetap lebih baik daripada ebook. Bahas." },
+        { "id": "ht-10", "type": "hot_take", "text": "Nongkrong yang bagus itu yang gak ada rencananya. Ambil sikap." }
+      ]
+    },
+    {
+      "id": "tantangan-receh",
+      "name": "Tantangan Receh",
+      "emoji": "🎲",
+      "color": "#C77DC0",
+      "description": "Tantangan ringan dan sosial. Mode poin: yang lain voting selesai atau enggak.",
+      "cards": [
+        { "id": "tr-01", "type": "dare", "text": "Tiruin gaya bicara salah satu orang di ruangan ini sampai ada yang nebak siapa." },
+        { "id": "tr-02", "type": "dare", "text": "Sebutin 5 merek mie instan dalam 10 detik." },
+        { "id": "tr-03", "type": "dare", "text": "Ceritain satu momen paling memalukan kamu yang masih bisa kamu ketawain." },
+        { "id": "tr-04", "type": "dare", "text": "Nyanyi reff satu lagu yang lagi kamu suka sekarang." },
+        { "id": "tr-05", "type": "dare", "text": "Kasih pujian tulus ke setiap orang di ruangan, satu per satu." },
+        { "id": "tr-06", "type": "dare", "text": "Bikin satu kalimat lucu pakai 3 kata yang disebut orang lain." },
+        { "id": "tr-07", "type": "dare", "text": "Tunjukin foto terakhir di galeri kamu (kalau aman) dan jelasin ceritanya." },
+        { "id": "tr-08", "type": "dare", "text": "Pose ala model selama 5 detik dan biarkan yang lain kasih rating." },
+        { "id": "tr-09", "type": "dare", "text": "Sebutin satu fakta random tentang diri kamu yang belum pernah orang sini tahu." },
+        { "id": "tr-10", "type": "dare", "text": "Tebak lagu yang lagi disenandungin salah satu teman (minta satu orang senandung dulu)." }
+      ]
+    },
+    {
+      "id": "nostalgia",
+      "name": "Nostalgia",
+      "emoji": "📼",
+      "color": "#A86F47",
+      "description": "Lempar balik ke masa kecil dan kenangan.",
+      "cards": [
+        { "id": "no-01", "type": "question", "text": "Apa mainan atau game favorit kamu waktu kecil?" },
+        { "id": "no-02", "type": "question", "text": "Cita-cita kamu waktu SD dulu apa?" },
+        { "id": "no-03", "type": "question", "text": "Jajanan masa kecil yang paling kamu kangenin sekarang apa?" },
+        { "id": "no-04", "type": "question", "text": "Lagu apa yang langsung bikin kamu inget masa sekolah?" },
+        { "id": "no-05", "type": "question", "text": "Acara TV apa yang wajib kamu tonton waktu kecil?" },
+        { "id": "no-06", "type": "question", "text": "Hal paling nakal yang pernah kamu lakukan waktu kecil apa?" },
+        { "id": "no-07", "type": "question", "text": "Siapa sahabat pertama kamu, dan masih kontak gak sampai sekarang?" },
+        { "id": "no-08", "type": "question", "text": "Tempat liburan masa kecil yang paling berkesan di mana?" },
+        { "id": "no-09", "type": "question", "text": "Gaya rambut atau fashion kamu yang paling kamu sesali dulu?" },
+        { "id": "no-10", "type": "question", "text": "Apa hal yang dulu kamu pikir keren banget tapi sekarang lucu kalau diinget?" }
+      ]
+    },
+    {
+      "id": "receh-ngakak",
+      "name": "Receh & Ngakak",
+      "emoji": "🤣",
+      "color": "#E0A030",
+      "description": "Receh parah, niatnya bikin ngakak. Santuy aja.",
+      "cards": [
+        { "id": "rr-01", "type": "dare", "text": "Tirukan suara hewan favoritmu, biar yang lain nebak hewan apa." },
+        { "id": "rr-02", "type": "question", "text": "Kalau hidup kamu ada soundtrack-nya, lagu apa yang muter pas kamu masuk ruangan?" },
+        { "id": "rr-03", "type": "this_or_that", "text": "Tim mana nih?", "options": ["Teh anget", "Es teh"] },
+        { "id": "rr-04", "type": "would_you_rather", "text": "Lebih pilih mana?", "options": ["Viral di TikTok sehari", "Hidup tenang gak dikenal selamanya"] },
+        { "id": "rr-05", "type": "dare", "text": "Bikin caption paling alay buat foto terakhir di galeri kamu." },
+        { "id": "rr-06", "type": "question", "text": "Apa typo paling parah yang pernah kamu kirim ke orang penting?" },
+        { "id": "rr-07", "type": "never_have_i_ever", "text": "Pernah gak pernah... ketawa sendiri liat hp di tempat umum." },
+        { "id": "rr-08", "type": "hot_take", "text": "Mie instan paling enak itu yang setengah mateng. Setuju gak?" },
+        { "id": "rr-09", "type": "dare", "text": "Sebutin 5 lagu wajib karaoke versi kamu dalam 10 detik." },
+        { "id": "rr-10", "type": "this_or_that", "text": "Pilih satu (jangan boong):", "options": ["Bucin", "Jomblo bahagia"] }
+      ]
+    },
+    {
+      "id": "brainrot",
+      "name": "Brainrot Mode",
+      "emoji": "🧠",
+      "color": "#8E7CC3",
+      "description": "Pertanyaan ala anak internet. Chronically online detected.",
+      "cards": [
+        { "id": "br-01", "type": "would_you_rather", "text": "Lebih pilih mana?", "options": ["Cuma bisa ngomong pakai bahasa meme", "Cuma bisa ngomong formal banget"] },
+        { "id": "br-02", "type": "hot_take", "text": "Story 24 jam lebih jujur daripada feed yang dipoles. Setuju?" },
+        { "id": "br-03", "type": "this_or_that", "text": "Pilih cepat:", "options": ["Skip iklan", "Skip basa-basi"] },
+        { "id": "br-04", "type": "would_you_rather", "text": "Lebih pilih mana?", "options": ["Kuota unlimited tapi sinyal lemot", "Kuota dikit tapi sinyal ngebut"] },
+        { "id": "br-05", "type": "hot_take", "text": "Notif grup keluarga itu teror halus. Bahas." },
+        { "id": "br-06", "type": "question", "text": "Trend internet apa yang dulu kamu ikutin tapi sekarang malu sendiri?" },
+        { "id": "br-07", "type": "this_or_that", "text": "Tim mana?", "options": ["Dark mode", "Light mode"] },
+        { "id": "br-08", "type": "would_you_rather", "text": "Lebih pilih mana?", "options": ["Baca chat tapi gak bisa bales seharian", "Bales cepat tapi salah ketik mulu"] },
+        { "id": "br-09", "type": "hot_take", "text": "Bales chat 'P' doang itu dosa kecil. Setuju gak?" },
+        { "id": "br-10", "type": "question", "text": "Kalau kamu jadi satu menu meme, kamu jadi apa dan kenapa?" }
+      ]
+    },
+    {
+      "id": "jujur-receh",
+      "name": "Jujur-jujuran",
+      "emoji": "🫣",
+      "color": "#E07B9A",
+      "description": "Truth ringan buat circle. Berani jujur gak?",
+      "cards": [
+        { "id": "jr-01", "type": "question", "text": "Siapa di ruangan ini yang paling mungkin jadi sultan duluan?" },
+        { "id": "jr-02", "type": "question", "text": "Apa kebiasaan kamu yang kelihatan sepele tapi sebenernya nyebelin?" },
+        { "id": "jr-03", "type": "question", "text": "Hal apa yang kamu pura-pura ngerti padahal nggak sama sekali?" },
+        { "id": "jr-04", "type": "question", "text": "Kapan terakhir kamu boong kecil biar gak ribet, dan soal apa?" },
+        { "id": "jr-05", "type": "question", "text": "Siapa orang pertama yang kamu hubungi kalau ada gosip seru?" },
+        { "id": "jr-06", "type": "question", "text": "Apa guilty pleasure kamu yang biasanya kamu sembunyiin?" },
+        { "id": "jr-07", "type": "question", "text": "Kalau bisa baca satu chat orang di ruangan ini, kamu mau baca chat siapa?" },
+        { "id": "jr-08", "type": "question", "text": "Hal paling spontan yang pernah kamu lakuin demi gebetan apa?" },
+        { "id": "jr-09", "type": "question", "text": "Apa barang yang kamu beli mahal tapi nyesel sampai sekarang?" },
+        { "id": "jr-10", "type": "question", "text": "Jujur, kalau besok libur dadakan, kamu bakal produktif atau rebahan total?" }
+      ]
+    }
+  ]
+}

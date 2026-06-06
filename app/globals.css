@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-body: var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
+  --font-pixel: var(--font-press), ui-monospace, monospace;
+}
+
+@theme {
+  --color-cream: #fbf3e2;
+  --color-cream-2: #f2e3c9;
+  --color-ink: #3a2e28;
+  --color-ink-soft: #6b574c;
+  --color-brand: #d9603b;
+  --color-brand-dark: #b94b2c;
+  --color-wood: #c8895a;
+  --color-wood-dark: #a86f47;
+  --color-plant: #4e8050;
+  --color-gold: #f4c95d;
+  --color-grape: #8e7cc3;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 50% -10%, #e9c79a 0%, transparent 60%),
+    linear-gradient(180deg, #c8895a 0%, #a86f47 100%);
+}
+
+/* Crisp pixel art everywhere a canvas is shown */
+canvas {
+  image-rendering: pixelated;
+}
+
+.font-pixel {
+  font-family: var(--font-pixel);
+}
+
+/* cozy panel */
+.panel {
+  background: var(--color-cream);
+  border: 2px solid #e2cda3;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.6) inset,
+    0 10px 30px rgba(58, 46, 40, 0.25);
+}
+
+/* chunky button feedback */
+.btn-pop {
+  transition:
+    transform 80ms ease,
+    box-shadow 80ms ease,
+    filter 80ms ease;
+}
+.btn-pop:hover {
+  filter: brightness(1.05);
+}
+.btn-pop:active {
+  transform: translateY(2px);
+}
+
+@keyframes pop-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.92) translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+.animate-pop {
+  animation: pop-in 180ms ease-out;
+}
+
+@keyframes float-up {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-26px);
+  }
+}
+.animate-float {
+  animation: float-up 1.5s ease-out forwards;
+}
+
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.animate-slide {
+  animation: slide-in 200ms ease-out;
+}
+
+@keyframes wiggle {
+  0%,
+  100% {
+    transform: rotate(-2deg);
+  }
+  50% {
+    transform: rotate(2deg);
+  }
+}
+.animate-wiggle {
+  animation: wiggle 1.2s ease-in-out infinite;
+}
+
+.scroll-soft {
+  scrollbar-width: thin;
+  scrollbar-color: #cdb389 transparent;
+}
+.scroll-soft::-webkit-scrollbar {
+  width: 8px;
+}
+.scroll-soft::-webkit-scrollbar-thumb {
+  background: #cdb389;
+  border-radius: 8px;
+}
