@@ -1,14 +1,14 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
-import { useParams, useRouter } from "next/navigation";
+import { Suspense, useCallback, useEffect, useRef, useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
 
-import { useLocalIdentity } from "../../../hooks/useLocalIdentity";
-import { useRoom } from "../../../hooks/useRoom";
-import { normalizeRoomCode } from "../../../lib/ids";
-import { audio } from "../../../lib/audio";
-import { MUSIC_TRACKS, emoteById } from "../../../lib/constants";
-import { getDeck } from "../../../lib/decks";
+import { useLocalIdentity } from "../../hooks/useLocalIdentity";
+import { useRoom } from "../../hooks/useRoom";
+import { normalizeRoomCode } from "../../lib/ids";
+import { audio } from "../../lib/audio";
+import { MUSIC_TRACKS, emoteById } from "../../lib/constants";
+import { getDeck } from "../../lib/decks";
 import {
   activePlayerId,
   getPlayer,
@@ -16,25 +16,25 @@ import {
   totalTurns,
   type Avatar,
   type Player,
-} from "../../../lib/state";
-import type { InteractableKind } from "../../../lib/map";
-import type { ClientMessage } from "../../../lib/protocol";
+} from "../../lib/state";
+import type { InteractableKind } from "../../lib/map";
+import type { ClientMessage } from "../../lib/protocol";
 
-import GameCanvas, { type GameEngineApi } from "../../../game/GameCanvas";
-import NameAvatarSetup from "../../../components/NameAvatarSetup";
-import TopBar from "../../../components/TopBar";
-import PlayerList from "../../../components/PlayerList";
-import LobbyPanel from "../../../components/LobbyPanel";
-import HostSettings from "../../../components/HostSettings";
-import TurnBanner from "../../../components/TurnBanner";
-import DeckPicker from "../../../components/DeckPicker";
-import CardModal from "../../../components/CardModal";
-import EmoteBar from "../../../components/EmoteBar";
-import ReactionStream, { type Reaction } from "../../../components/ReactionStream";
-import ResultsScreen from "../../../components/ResultsScreen";
-import Toasts, { type Toast } from "../../../components/Toasts";
-import Chat, { type ChatMessage } from "../../../components/Chat";
-import { HelpModal, AboutModal, DecksModal } from "../../../components/InfoModals";
+import GameCanvas, { type GameEngineApi } from "../../game/GameCanvas";
+import NameAvatarSetup from "../../components/NameAvatarSetup";
+import TopBar from "../../components/TopBar";
+import PlayerList from "../../components/PlayerList";
+import LobbyPanel from "../../components/LobbyPanel";
+import HostSettings from "../../components/HostSettings";
+import TurnBanner from "../../components/TurnBanner";
+import DeckPicker from "../../components/DeckPicker";
+import CardModal from "../../components/CardModal";
+import EmoteBar from "../../components/EmoteBar";
+import ReactionStream, { type Reaction } from "../../components/ReactionStream";
+import ResultsScreen from "../../components/ResultsScreen";
+import Toasts, { type Toast } from "../../components/Toasts";
+import Chat, { type ChatMessage } from "../../components/Chat";
+import { HelpModal, AboutModal, DecksModal } from "../../components/InfoModals";
 
 type ModalKind = "settings" | "help" | "about" | "decks" | null;
 
@@ -51,11 +51,10 @@ const KONAMI = [
   "a",
 ];
 
-export default function RoomPage() {
-  const params = useParams();
+function RoomInner() {
   const router = useRouter();
-  const raw = Array.isArray(params.roomId) ? params.roomId[0] : params.roomId;
-  const roomId = normalizeRoomCode(raw ?? "");
+  const searchParams = useSearchParams();
+  const roomId = normalizeRoomCode(searchParams.get("id") ?? "");
 
   const { token, identity, saveIdentity, ready } = useLocalIdentity();
 
@@ -491,5 +490,14 @@ function Center({ children }: { children: React.ReactNode }) {
     <main className="flex min-h-full items-center justify-center p-4">
       <div className="panel rounded-2xl px-6 py-5 text-center text-ink">{children}</div>
     </main>
+  );
+}
+
+// useSearchParams must live under a Suspense boundary for static export.
+export default function RoomPage() {
+  return (
+    <Suspense fallback={<Center>Memuat...</Center>}>
+      <RoomInner />
+    </Suspense>
   );
 }

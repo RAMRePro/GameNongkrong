@@ -14,12 +14,16 @@ export interface Transport {
   disconnect(): void;
 }
 
-/** Resolve the PartyKit host from env, falling back to the local dev server. */
+/** Resolve the PartyKit host. Priority: explicit env var, then (in production)
+ *  the same origin that served the page (works when PartyKit serves the web app
+ *  itself), then the local dev server. */
 export function partyKitHost(): string {
   const env = process.env.NEXT_PUBLIC_PARTYKIT_HOST;
   if (env && env.length > 0) return env;
   if (process.env.NODE_ENV !== "production") return "127.0.0.1:1999";
-  return ""; // production but unconfigured -> surfaced as an error in the UI
+  // production: served from the PartyKit domain, so the party is same-origin
+  if (typeof window !== "undefined" && window.location.host) return window.location.host;
+  return "";
 }
 
 export function isTransportConfigured(): boolean {

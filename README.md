@@ -37,8 +37,7 @@
 
 ## 💸 Kenapa Rp0
 
-- **Web** di **Vercel Hobby** (gratis untuk personal).
-- **Realtime** pakai **PartyKit** (platform fee gratis) di atas **Cloudflare Workers + Durable Objects** yang punya **free tier** (100k request/hari, DO gratis). Ruangan ini efemeral dan cuma dipakai segelintir orang, jadi jauh di bawah batas gratis dan tanpa storage persisten.
+- **Web + realtime** di-host bareng oleh **PartyKit** (platform fee gratis) di atas **Cloudflare Workers + Durable Objects** yang punya **free tier** (100k request/hari, DO gratis). Web-nya di-export jadi statis dan disajikan PartyKit, server room-nya jalan di Worker yang sama. Ruangan efemeral, tanpa storage persisten, jadi jauh di bawah batas gratis. (Vercel Hobby tetap bisa dipakai buat web kalau mau, juga gratis.)
 - **Art** digambar kode (nol aset berbayar), **audio** disintesis (nol lisensi), **font** OSS.
 
 Tidak ada satu pun layanan berbayar yang dibutuhkan.
@@ -59,28 +58,26 @@ Buka `http://localhost:3000`. Mau tes multiplayer? Buka link ruangan yang sama d
 
 > Di lokal, kalau `NEXT_PUBLIC_PARTYKIT_HOST` belum diset, client otomatis nyambung ke `127.0.0.1:1999`.
 
-## 🌐 Deploy (semua gratis)
+## 🌐 Deploy (1 perintah, semua gratis)
 
-Dua target deploy: web ke Vercel, server realtime ke PartyKit.
-
-**1. Server realtime (PartyKit)**
+Web DAN realtime di-host sekaligus oleh PartyKit (web di-export jadi statis ke `out/`,
+lalu disajikan PartyKit bareng server room-nya). Jadi cukup satu deploy, tanpa Vercel:
 
 ```bash
-npx partykit deploy
+npm run deploy        # = next build (hasil ke out/) lalu partykit deploy
 ```
 
-Catat host yang dikembalikan, contohnya `nongkrong.<username>.partykit.dev`.
+Pertama kali bakal minta login GitHub (gratis, buat PartyKit/Cloudflare). Setelah sukses,
+buka URL yang dikasih, contoh `https://nongkrong.<username>.partykit.dev/`. Selesai,
+bagikan linknya, nongkrong. Tiap mau update, jalanin `npm run deploy` lagi.
 
-**2. Web (Vercel)**
+> Karena web dan party satu domain, client otomatis nyambung ke origin yang sama,
+> jadi `NEXT_PUBLIC_PARTYKIT_HOST` tidak perlu diset.
 
-- Push repo ini ke GitHub, lalu import ke Vercel (preset Next.js, build default).
-- Di Project Settings, tambahkan environment variable:
-  ```
-  NEXT_PUBLIC_PARTYKIT_HOST = nongkrong.<username>.partykit.dev
-  ```
-- Deploy. Tiap push ke `main` redeploy otomatis.
-
-Selesai. Bagikan link, nongkrong.
+**Alternatif (kalau mau web di Vercel):** set `output: "export"` boleh dimatikan,
+deploy web ke Vercel (`vercel` CLI atau import repo), lalu set env
+`NEXT_PUBLIC_PARTYKIT_HOST = nongkrong.<username>.partykit.dev` di Vercel, dan tetap
+`npx partykit deploy` buat realtime-nya.
 
 ## 🎮 Kontrol
 

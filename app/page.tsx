@@ -15,7 +15,7 @@ export default function Home() {
   function createRoom() {
     setCreating(true);
     const c = generateRoomCode();
-    router.push(`/room/${c}`);
+    router.push(`/room/?id=${c}`);
   }
 
   function joinRoom() {
@@ -25,7 +25,7 @@ export default function Home() {
       return;
     }
     setJoining(true);
-    router.push(`/room/${c}`);
+    router.push(`/room/?id=${c}`);
   }
 
   return (
